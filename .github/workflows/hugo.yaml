@@ -28,9 +28,7 @@ jobs:
 
       - name: Install Hugo Extended & Dart Sass
         run: |
-          wget -qO hugo.deb "https://github.com"
-          sudo dpkg -i hugo.deb
-          rm hugo.deb
+          sudo snap install hugo
           sudo npm install -g sass
 
       - name: Install Node dependencies
