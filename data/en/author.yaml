@@ -1,6 +1,6 @@
 # some information about you
-name: "John Doe"
-nickname: "John"
+name: "Yuwei Gao"
+nickname: "Yuwei"
 # greeting message before your name. it will default to "Hi! I am" if not provided
 greeting: "Hi, I am"
 image: "images/author/john.png"
@@ -10,9 +10,9 @@ contactInfo:
   # email:
   # - "johndoe@example.com"
   # - "john@work.example.com"
-  email: "johndoe@example.com"
-  phone: "+0123456789"
-  github: johndoe
+  email: "yuwei.gao@wattpad.com"
+  phone: "4373403352"
+  github: lianhuashanlianhuashan
   linkedin: johndoe
   researchgate: john-doe
 
