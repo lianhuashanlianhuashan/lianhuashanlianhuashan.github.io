@@ -3,7 +3,7 @@ name: "Yuwei Gao"
 nickname: "Yuwei"
 # greeting message before your name. it will default to "Hi! I am" if not provided
 greeting: "Hi, I am"
-image: "images/author/yw.jpg"
+image: "images/author/yuwei.jpg"
 # give your some contact information. they will be used in the footer
 contactInfo:
   # `email` can also be a list of addresses, each shown as its own link:
@@ -13,8 +13,8 @@ contactInfo:
   email: "yuwei.gao@wattpad.com"
   phone: "4373403352"
   github: lianhuashanlianhuashan
-  linkedin: johndoe
-  researchgate: john-doe
+  linkedin: ywgao
+  # researchgate: john-doe
 
 # some summary about what you do
 summary:
