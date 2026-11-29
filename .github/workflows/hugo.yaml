@@ -19,22 +19,28 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          submodules: recursive
+        uses: actions/checkout@v5
+
       - name: Setup Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
           node-version: "22"
+
+      - name: Install Hugo Extended & Dart Sass
+        run: |
+          wget -qO hugo.deb "https://github.com"
+          sudo dpkg -i hugo.deb
+          rm hugo.deb
+          sudo npm install -g sass
+
       - name: Install Node dependencies
-        run: npm install
-      - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v3
-        with:
-          hugo-version: "0.170.1"
-          extended: true
+        run: |
+          rm -rf package-lock.json node_modules
+          npm install
+
       - name: Build
         run: hugo --minify
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
