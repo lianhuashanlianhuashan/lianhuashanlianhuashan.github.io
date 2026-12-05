@@ -26,9 +26,11 @@ experiences:
     # end: Dec 2020
     # give some points about what was your responsibilities at the company.
     responsibilities:
-    - Design and develop XYZ tool for ABC task
-    - Design, develop and manage disaster recovery tool [Xtool](https://www.example.com) that backup Kubernetes volumes, databases, and cluster's resource definition.
-    - Lead backend team.
+    - Develop in both Go microservices as well as a PHP monolith
+    - Utilize AWS services and Datadog to writing new features, refactor, resolve bugs
+    - Collaborate with stakeholders (Product Managers, Marketing, other Engineers)
+    - Learn industry standards for software development, including JIRA, Git/Github, Confluence, etc
+    # - Design, develop and manage disaster recovery tool [Xtool](https://www.example.com) that backup Kubernetes volumes, databases, and cluster's resource definition.
 
   # - designation: Junior Software Engineer
   #   start: Nov 2017
