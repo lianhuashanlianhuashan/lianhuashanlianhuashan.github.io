@@ -2,7 +2,7 @@
 baseURL: https://lianhuashanlianhuashan.github.io/
 
 locale: en-us
-title: "John's Portfolio"
+title: "Yuwei's Portfolio"
 
 
 theme: toha
@@ -44,7 +44,7 @@ languages:
   en:
     locale: en
     label: English
-    title: "John's Blog"
+    title: "Yuwei's Blog"
     weight: 1
   bn:
     locale: bn
