@@ -27,12 +27,31 @@ accomplishments:
   courseOverview: Awarded upon admission for academic excellence and renewed annually for maintaining a CGPA above 3.70 (current CGPA 3.87 / 4.0).
   # certificateURL: "https://example.com"
 
-- name: Mastering Multithreading Programming with Go (Golang)
-  timeline: "Nov 2017 - Mar 2018"
+- name: CAP HS Prize Exam Canadian Top 20 & China National Gold
+  timeline: "2023"
   organization:
-    name: Udemy
-    url: https://www.udemy.com
-  courseOverview: Discover how to create responsive and high performance software. Develop programs with Golang that are highly Concurrent and Parallel. Improve your programming skills in Go with more advanced, multithreading topics.
-  certificateURL: "https://example.com"
+    name: Canadian Association of Physicists
+    url: https://cap.ca/
+  courseOverview: A national physics competition testing logical and creative problem-solving beyond standard classroom curricula across mechanics, optics, and electromagnetism.
+  # certificateURL: "https://example.com"
  
+- name: Gold Award in BPhO Senior Physics Challenge for problem solving
+  timeline: "2023"
+  organization:
+    name: British Physics Olympiad
+    url: https://www.bpho.org.uk/
+  courseOverview: A national UK physics competition designed to stretch Year 12 students beyond standard curriculum material through rigorous, multi-step analytical problem-solving. Awarded to top-scoring participants demonstrating strong physical intuition and mathematical reasoning.
 
+- name: Computational & Algorithmic Thinking — Distinction
+  timeline: "2023"
+  organization:
+    name: Australian Maths Trust
+    url: https://amt.edu.au/
+  courseOverview: An international problem-solving competition that assesses algorithmic thinking, logic, and structured pattern recognition without requiring prior coding experience, using unique three-stage tasks where participants design informal algorithms and apply them to test data of increasing complexity.
+
+- name: PhysicsBowl National Silver (Division 1)
+  timeline: "2022"
+  organization:
+    name: American Association of Physics Teachers
+    url: https://aapt.org/
+  courseOverview: An international high school physics competition featuring a timed exam across mechanics, thermodynamics, waves, and electromagnetism. National Silver recognizes top-tier regional/national ranking.
