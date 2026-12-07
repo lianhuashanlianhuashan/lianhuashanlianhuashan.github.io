@@ -25,17 +25,25 @@ buttons:
 # Your Skills.
 # Give a summary of you each skill in the summary section.
 skills:
-- name: Kubernetes
-  logo: /images/sections/skills/kubernetes.png
-  summary: "Capable of deploying, managing application on Kubernetes. Experienced in writing Kubernetes controllers for CRDs."
-  categories: ["container"]
-  url: "https://kubernetes.io/"
-
 - name: Go Development
   logo: /images/sections/skills/go.png
   summary: "Using as the main language for professional development. Capable of writing scalable, testable, and maintainable program."
   categories: ["basic", "language"]
   url: "https://golang.org/"
+
+- name: Java
+  summary: "Developed an Android Safety-app using Java. Proficient with object-orientated programming."
+  categories: ["basic", "language"]
+
+- name: Python
+  summary: "Build a web server backend with flask framework in Python. Developed Ren'py projects based on python."
+  categories: ["basic", "language"]
+  
+- name: Kubernetes
+  logo: /images/sections/skills/kubernetes.png
+  summary: "Capable of deploying, managing application on Kubernetes. Experienced in writing Kubernetes controllers for CRDs."
+  categories: ["container"]
+  url: "https://kubernetes.io/"
 
 - name: Cloud Computing
   logo: /images/sections/skills/cloud.png
@@ -80,11 +88,11 @@ skills:
   categories: ["container"]
   url: "https://www.docker.com/"
 
-- name: Prometheus
-  logo: /images/sections/skills/prometheus.png
+- name: Datadog
+  logo: /images/sections/skills/Datadog.png
   summary: "Capable of setup, configure Prometheus metrics. Experienced with PromQL, AlertManager. Also, experienced with writing metric exporters."
   categories: ["basic"]
-  url: "https://prometheus.io/"
+  url: "https://www.datadoghq.com/"
 
 - name: Linux
   logo: /images/sections/skills/linux.png
@@ -93,11 +101,11 @@ skills:
 
 - name: Git
   logo: /images/sections/skills/git.png
-  summary: "Experienced with git-based development. Mostly, use Github. Also, have experience in working with GitLab."
+  summary: "Experienced with git-based development."
   categories: ["basic"]
   url: "https://git-scm.com/"
 
-- name: C++
+- name: C
   logo: /images/sections/skills/c++.png
-  summary: "Know basic C/C++ programming. Used for contest programming and problem solving."
+  summary: "•	Developed a multiplayer server on Linux/Ubuntu supporting multiple clients with non-blocking sockets and Epoll."
   categories: ["basic", "language"]

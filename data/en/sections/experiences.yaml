@@ -23,13 +23,14 @@ experiences:
   - designation: Software Engineer Intern
     start: Sep 2026
     # don't provide end date if you are currently working there. It will be replaced by "Present"
-    # end: Dec 2020
+    end: Dec 2027
     # give some points about what was your responsibilities at the company.
     responsibilities:
-    - Develop in both Go microservices as well as a PHP monolith
-    - Utilize AWS services and Datadog to writing new features, refactor, resolve bugs
-    - Collaborate with stakeholders (Product Managers, Marketing, other Engineers)
-    - Learn industry standards for software development, including JIRA, Git/Github, Confluence, etc
+    - Migrated notification delivery from a legacy PHP monolith to a Go microservice, leveraging Apache Kafka to process asynchronous domain events reliably.
+    - Built a scheduled email campaign for a Writeathon event under a tight deadline by partnering with product managers on Figma designs, storing HTML email image assets in AWS S3, and integrating gRPC endpoints via generated Protobuf (pb.go) interfaces.
+    - Upgraded production Redis clusters on AWS ElastiCache using Terraform to keep caching infrastructure current with zero downtime.
+    - Monitored service health via Datadog metrics and logs to verify new deployments, safely deprecate unused legacy code, and catch regressions after code changes.
+    - Increased code reliability by writing interface-driven unit tests in Go with mockgen, shipping changes through a Kubernetes and GitHub workflow.
     # - Design, develop and manage disaster recovery tool [Xtool](https://www.example.com) that backup Kubernetes volumes, databases, and cluster's resource definition.
 
   # - designation: Junior Software Engineer
