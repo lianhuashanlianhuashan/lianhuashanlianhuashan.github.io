@@ -19,7 +19,7 @@ company:
 # resume: "files/resume.pdf"
 
 # a summary about you
-summary: 'I am a passionate software engineer with x years of working experience. I built OSS tools for [Kubernetes](https://kubernetes.io/) using GO. My tools help people to deploy their workloads in Kubernetes. Sometimes, I work on some fun projects such as writing a theme, etc.'
+summary: I am a Computer Science (Co-op) and Molecular Biology undergraduate at the University of Toronto (Class of 2028) and a Software Engineer Intern at Wattpad. I enjoy building reliable backend services, cloud infrastructure, and low-level systems in Go, C, and Python—from event-driven microservices and AWS deployments to non-blocking Linux socket servers.
 
 # your social links
 # give as many as you want. use font-awesome for the icons.
@@ -83,12 +83,12 @@ badges:
 #   badge: "https://images.credly.com/size/680x680/images/e027514f-9d07-4b29-862f-fe21a8aaebf1/ae.png"
 
 - type: soft-skill-indicator
-  name: Leadership
+  name: Problem Solving
   percentage: 85
   color: blue
 
 - type: soft-skill-indicator
-  name: Team Work
+  name: Team Collaboration
   percentage: 90
   color: yellow
 

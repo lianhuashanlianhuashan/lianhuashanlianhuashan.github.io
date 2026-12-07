@@ -27,7 +27,7 @@ projects:
   timeline: "May 2026 - June 2026"
   repo: https://github.com/lianhuashanlianhuashan/My-Note-App # If your project is a public repo on GitHub, then provide this link. it will show star count.
   #url: ""  # If your project is not a public repo but it has a website or any external details url then provide it here. don't provide "repo" and "url" simultaneously.
-  summary: AWS EC2 and S3 supported note upload & download website.
+  summary: Note upload & download website hosted on AWS EC2 virtual machine, using Flask-framework in Python as backend, Javascript & HTML as frontend, utilizing AWS S3 storage.
   tags: ["professional", "cloud"]
 
 - name: Tensorflow
