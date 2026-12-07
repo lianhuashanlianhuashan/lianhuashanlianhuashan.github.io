@@ -63,8 +63,8 @@ projects:
   timeline: "June - August 2025"
   repo: https://github.com/lianhuashanlianhuashan/Safety-Planning-Android-App
   #url: ""
-  summary: The best way to write secure and reliable applications. Write nothing; deploy nowhere.
-  tags: ["hobby", "fun"]
+  summary: Developed an Android app using Java, Firebase Realtime Database, Firebase Storage, Android download manager.\nDesigned the UI and visual system, including XML layouts, theming (Day/Night), styles, fonts, and resource management. 
+  tags: ["academic"]
 
 - name: Toha
   logo: /images/sections/projects/toha.png
