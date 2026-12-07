@@ -35,7 +35,7 @@ degrees:
   timeframe: 2024 - 2028
   institution:
     name: University of Toronto
-    url: "#"
+    url: "https://www.utoronto.ca/"
     logo: /images/sections/education/university.webp
     # Can optionally show a different logo for dark theme
     # darkLogo: /images/sections/education/university.jpg
