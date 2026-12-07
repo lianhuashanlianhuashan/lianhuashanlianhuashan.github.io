@@ -107,5 +107,5 @@ skills:
 
 - name: C
   logo: /images/sections/skills/c++.png
-  summary: "•	Developed a multiplayer server on Linux/Ubuntu supporting multiple clients with non-blocking sockets and Epoll."
+  summary: "Developed a multiplayer server on Linux/Ubuntu supporting multiple clients with non-blocking sockets and Epoll."
   categories: ["basic", "language"]
