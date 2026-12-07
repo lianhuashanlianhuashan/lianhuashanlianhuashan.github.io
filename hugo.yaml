@@ -46,11 +46,11 @@ languages:
     label: English
     title: "Yuwei's Blog"
     weight: 1
-  bn:
-    locale: bn
-    label: বাংলা
-    title: জনের ব্লগ
-    weight: 2
+  # bn:
+  #   locale: bn
+  #   label: বাংলা
+  #   title: জনের ব্লগ
+  #   weight: 2
 
 # default language for the content
 defaultContentLanguage: en
