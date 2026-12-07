@@ -70,7 +70,7 @@ badges:
 - type: certification
   name: Intro to Machine Learning
   url: "https://www.kaggle.com/learn/certification/shanshuhong34/intro-to-machine-learning"
-  badge: "assets/images/sections/about/kaggle_logo.jpg"
+  badge: "images/sections/about/kaggle_logo.jpg"
 
 # - type: certification
 #   name: Istio and IBM Cloud Kubernetes Service
