@@ -156,7 +156,7 @@ params:
       enable: true
       modern:
         enable: true
-        navigation: bar # bar | rail
+        navigation: rail # bar | rail
         hero:
           style: photo # photo | surface
         search:
