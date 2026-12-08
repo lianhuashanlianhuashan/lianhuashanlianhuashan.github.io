@@ -19,7 +19,7 @@ company:
 # resume: "files/resume.pdf"
 
 # a summary about you
-summary: I am a Computer Science (Co-op) and Molecular Biology undergraduate at the University of Toronto (Class of 2028) and a Software Engineer Intern at Wattpad. I enjoy building reliable backend services, cloud infrastructure, and low-level systems in Go, C, and Python—from event-driven microservices and AWS deployments to non-blocking Linux socket servers.
+summary: I am a Computer Science (Co-op) and Molecular Biology undergraduate at the University of Toronto and a Software Engineer Intern at Wattpad. I enjoy building reliable backend services, cloud infrastructure, and low-level systems in Go, C, and Python—from event-driven microservices and AWS deployments to non-blocking Linux socket servers.
 
 # your social links
 # give as many as you want. use font-awesome for the icons.

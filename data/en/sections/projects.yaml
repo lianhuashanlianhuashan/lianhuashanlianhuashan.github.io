@@ -30,32 +30,17 @@ projects:
   summary: Note upload & download website hosted on AWS EC2 virtual machine, using Flask-framework in Python as backend, Javascript & HTML as frontend, utilizing AWS S3 storage.
   tags: ["professional", "cloud"]
 
-- name: Tensorflow
-  logo: /images/sections/projects/tensorflow.png
-  role: Developer
-  timeline: "May 2018 - Present"
-  repo: https://github.com/tensorflow/tensorflow
-  #url: ""
-  summary: An Open Source Machine Learning Framework for Everyone.
-  tags: ["professional", "machine-learning"]
 
-- name: A sample academic paper
-  role: Team Lead
-  timeline: "Jan 2017 - Nov 2017"
-  url: "https://www.example.com"
-  summary: Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente eius reprehenderit animi suscipit autem eligendi esse amet aliquid error eum. Accusantium distinctio soluta aliquid quas placeat modi suscipit eligendi nisi.
-  tags: ["academic","iot"]
-
-- name: Rich Content
-  url: "/posts/diagrams-media-and-embeds/"
-  # Optional: control how project links open. Allowed values: "blank" (default) or "self".
-  # "blank" opens links in a new tab, "self" opens them in the current tab.
-  target: self
-  # Optional: when true, project tags become links to the corresponding /tags/<tag>/ pages.
-  # Defaults to false (tags are rendered as non-clickable badges).
-  linkTags: true
-  summary: Links on this post will open in the current tab. And Tags are clickable links in the post tags.
-  tags: ["Multi-lingual","Content Organization","Markdown"]
+# - name: Rich Content
+#   url: "/posts/diagrams-media-and-embeds/"
+#   # Optional: control how project links open. Allowed values: "blank" (default) or "self".
+#   # "blank" opens links in a new tab, "self" opens them in the current tab.
+#   target: self
+#   # Optional: when true, project tags become links to the corresponding /tags/<tag>/ pages.
+#   # Defaults to false (tags are rendered as non-clickable badges).
+#   linkTags: true
+#   summary: Links on this post will open in the current tab. And Tags are clickable links in the post tags.
+#   tags: ["Multi-lingual","Content Organization","Markdown"]
 
 - name: Safety Planning Android App
   logo: /images/sections/projects/android_app.webp
