@@ -127,7 +127,8 @@ params:
 
   # Configure the number of section title visible in the top navbar
   topNavbar:
-    maxVisibleSections: 0
+    enable: false
+    maxVisibleSections: 5
 
   # Homepage layout
   home:
