@@ -70,7 +70,9 @@ degrees:
   - Present undergraduate research poster "Protein Misfolding in the Gut and Parkinson's Disease" 
   - Attend Undergraduate Engineering Research Day
   - 5-minute solo documentary filmed across 4+ Toronto locations on animal metabolism
-  # customSections: #(optional)
+  customSections: #(optional)
+    - name: Scholarship & Awards
+      content: 2025-2026 Dean's List, UofT Green Path Entrance Scholarship
   #   - name: Thesis
   #     content: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
   #   - name: Supervisor
