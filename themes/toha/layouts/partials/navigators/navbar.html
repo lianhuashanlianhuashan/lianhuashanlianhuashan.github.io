@@ -101,11 +101,11 @@
 
     <div class="collapse navbar-collapse dynamic-navbar" id="top-nav-items">
       <ul class="nav navbar-nav ms-auto">
-        <li class="nav-item">
+        <!-- <li class="nav-item">
           <a class="nav-link" href="{{ if $portfolioHome }}#home{{else}}{{ partial "helpers/get-page-url.html" "" }}{{ if $portfolioLayout }}#home{{ end }}{{end}}">{{ i18n "home" }}</a>
-        </li>
+        </li> -->
         {{ if $sections }}
-          {{ $sectionCount := 1 }}
+          {{ $sectionCount := 0 }}
           {{ range sort $sections "section.weight" }}
             {{ if and (.section.enable) (.section.showOnNavbar)}}
               {{ $sectionCount  = add $sectionCount 1}}
