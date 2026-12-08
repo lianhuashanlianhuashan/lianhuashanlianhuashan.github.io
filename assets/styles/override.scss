@@ -1,0 +1,4 @@
+header nav ul li a[href="/"],
+header nav ul li a[href$="https://lianhuashanlianhuashan.github.io/"] {
+    display: none !important;
+}
