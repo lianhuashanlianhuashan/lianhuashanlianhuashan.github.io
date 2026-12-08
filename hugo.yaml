@@ -127,7 +127,7 @@ params:
 
   # Configure the number of section title visible in the top navbar
   topNavbar:
-    maxVisibleSections: 5
+    maxVisibleSections: 0
 
   # Homepage layout
   home:
@@ -156,7 +156,7 @@ params:
       enable: true
       modern:
         enable: true
-        navigation: rail # bar | rail
+        navigation: bar # bar | rail
         hero:
           style: photo # photo | surface
         search:
