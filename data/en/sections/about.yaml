@@ -68,7 +68,7 @@ resourceLinks:
 # You can also show a circular bar indicating the level of expertise on a certain skill
 badges:
 - type: certification
-  name: Intro to Machine Learning
+  name: Kaggle - Intro to Machine Learning
   url: "https://www.kaggle.com/learn/certification/shanshuhong34/intro-to-machine-learning"
   badge: "/images/sections/about/kaggle_logo.jpg"
 
