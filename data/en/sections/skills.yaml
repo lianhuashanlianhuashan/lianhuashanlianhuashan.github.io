@@ -17,6 +17,8 @@ buttons:
   filter: "basic"
 - name: Language
   filter: "language"
+- name: Cloud
+  filter: "cloud"
 - name: Container
   filter: "container"
 - name: Others
@@ -29,18 +31,20 @@ skills:
   logo: /images/sections/skills/go.png
   summary: "Using as the main language for professional development. Capable of writing scalable, testable, and maintainable program."
   categories: ["basic", "language"]
-  url: "https://golang.org/"
+  # url: "https://golang.org/"
 
 - name: Java
+  logo: /images/sections/skills/java.webp
   summary: "Developed an Android Safety-app using Java. Proficient with object-orientated programming."
   categories: ["basic", "language"]
 
 - name: Python
+  logo: /images/sections/skills/python.svg
   summary: "Build a web server backend with flask framework in Python. Developed Ren'py projects based on python."
   categories: ["basic", "language"]
 
 - name: AWS
-  logo: /images/sections/skills/aws.webp
+  logo: /images/sections/skills/amazon.webp
   summary: "Experienced with EC2, S3, ElastiCache (Redis), and managing cloud infrastructure as code using Terraform."
   categories: ["cloud", "others"]
   
@@ -51,7 +55,7 @@ skills:
   
 - name: Kubernetes
   logo: /images/sections/skills/kubernetes.png
-  summary: "Capable of deploying, managing application on Kubernetes. Experienced in writing Kubernetes controllers for CRDs."
+  summary: "Experienced with deploying, inspecting, and managing containerized backend services in Kubernetes production and staging workflows."
   categories: ["container"]
   url: "https://kubernetes.io/"
 
@@ -94,28 +98,28 @@ skills:
 
 - name: Docker
   logo: /images/sections/skills/docker.svg
-  summary: "Write most of the programs as dockerized container. Experienced with multi-stage, multi-arch build process."
+  summary: "Containerize backend services and development environments using Docker for consistent local testing and cloud deployment."
   categories: ["container"]
   url: "https://www.docker.com/"
 
 - name: Datadog
   logo: /images/sections/skills/Datadog.png
-  summary: "Capable of setup, configure Prometheus metrics. Experienced with PromQL, AlertManager. Also, experienced with writing metric exporters."
+  summary: "Used Datadog metrics and logs to monitor service health, verify deployments, catch regressions, and safely deprecate unused code."
   categories: ["basic"]
   url: "https://www.datadoghq.com/"
 
-- name: Linux
+- name: C
+  logo: /images/sections/skills/C.webp
+  summary: "Developed a multiplayer server on Linux/Ubuntu supporting multiple clients with non-blocking sockets and Epoll."
+  categories: ["basic", "language"]
+
+- name: Linux / Unix
   logo: /images/sections/skills/linux.png
-  summary: "Using as the main operating system. Capable of writing bash/shell scripts."
+  summary: "Comfortable working in Ubuntu and macOS Unix environments, navigating CLI workflows, and writing basic shell scripts."
   categories: ["others"]
 
 - name: Git
   logo: /images/sections/skills/git.png
-  summary: "Experienced with git-based development."
+  summary: "Collaborated with other engineers in git-based programming, including feature delivery, code review, and version control."
   categories: ["basic"]
   url: "https://git-scm.com/"
-
-- name: C
-  logo: /images/sections/skills/c++.png
-  summary: "Developed a multiplayer server on Linux/Ubuntu supporting multiple clients with non-blocking sockets and Epoll."
-  categories: ["basic", "language"]
