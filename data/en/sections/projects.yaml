@@ -22,7 +22,7 @@ buttons:
 # your projects
 projects:
 - name: EC2‑Hosted Cloud Note App
-  logo: /images/sections/projects/kubernetes.png
+  logo: /images/sections/skills/amazon.webp
   role: Owner
   timeline: "May 2026 - June 2026"
   repo: https://github.com/lianhuashanlianhuashan/My-Note-App # If your project is a public repo on GitHub, then provide this link. it will show star count.
@@ -52,8 +52,8 @@ projects:
   tags: ["academic"]
 
 - name: Multiplayer Online Asynchronous Server
-  logo: /images/sections/projects/toha.png
-  image: /images/sections/projects/toha_website.png
+  logo: /images/sections/skills/C.webp
+  # image: /images/sections/projects/toha_website.png
   role: Owner
   timeline: "Jun 2019 - Present"
   repo: https://github.com/lianhuashanlianhuashan/Multiplayer-Online-Asynchronous-Battleship
