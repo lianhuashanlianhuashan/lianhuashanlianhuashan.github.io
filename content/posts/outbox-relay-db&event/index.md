@@ -49,6 +49,7 @@ flowchart LR
    * I refactored the intermediate function signatures across several call layers to accept the caller's `tx` object as a parameter and pass it down to the outbox layer, removing the separate transaction creation so both writes committed or rolled back together.
 
 ```go {title="transactional-outbox-demo.go"}
+
 func handleSentimentChange(ctx context.Context, db *sql.DB, event SentimentEvent) error {
 	tx, err := db.BeginTx(ctx, nil)
 	if err != nil {

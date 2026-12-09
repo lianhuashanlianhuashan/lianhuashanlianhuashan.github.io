@@ -67,3 +67,10 @@ flowchart LR
 * **What I Would Do Differently Next Time:**
   Instead of relying only on a single test-user gate before opening traffic to 100% of users, I would look into using a **canary rollout** to gradually shift production traffic and catch edge cases at small percentages first.
 * **Connection to Career Goals:** Being able to navigate multi-repo backend architectures, work with Protobuf/Kafka contracts, and verify production changes with observability tools like Datadog gives me practical experience directly relevant to backend software engineering roles.
+
+<style>
+  .mermaid .cluster rect {
+    fill: transparent !important;
+    stroke: #94a3b8 !important;
+  }
+</style>
