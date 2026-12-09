@@ -14,7 +14,7 @@ series_weight: 30
 ## Visual Architecture Overview
 
 {{< mermaid align="center" >}}
-%%{init: {'theme': 'neutral'}}%%
+%%{init: {'theme': 'neutral','themeVariables': {'background': 'transparent'}}}%%
 flowchart LR
     subgraph Before ["Legacy Flow (Removed)"]
         direction LR
