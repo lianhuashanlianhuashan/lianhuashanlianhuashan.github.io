@@ -5,7 +5,7 @@ description: "How modern blog archives organize categories, tags, multi-part ser
 aliases:
   - /posts/lazyload/
   - /posts/engineering/series-search-and-pagination/
-categories: ["Engineering","aaa"]
+categories: ["Engineering"]
 tags: ["Navigation", "Series", "Search"]
 series: ["Toha Publishing Guide"]
 series_weight: 30
