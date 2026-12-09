@@ -304,7 +304,7 @@ params:
         mermaid:
           # For config options, see: https://mermaid-js.github.io/mermaid/#/Setup?id=configuration
           # Theme for light mode (default: 'default')
-          theme: default
+          theme: neutral
           # Theme for dark mode (default: 'dark')
           darkTheme: dark
 
