@@ -29,7 +29,7 @@ buttons:
 skills:
 - name: Go Development
   logo: /images/sections/skills/go.png
-  summary: "Using as the main language for professional development. Capable of writing scalable, testable, and maintainable program."
+  summary: "Used as main language for development in Wattpad industry experience."
   categories: ["basic", "language"]
   # url: "https://golang.org/"
 

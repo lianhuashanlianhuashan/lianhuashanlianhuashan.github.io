@@ -7,7 +7,7 @@ aliases:
   - /posts/engineering/migrate-go-php/
 categories: ["Backend"]
 tags: ["Go", "PHP", "Kafka", "Datadog"]
-series: ["Wattpad industry experience"]
+series: ["Wattpad Software Engineering Intern"]
 series_weight: 30
 ---
 
