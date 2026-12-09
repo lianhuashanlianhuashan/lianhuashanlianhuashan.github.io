@@ -15,14 +15,14 @@ series_weight: 30
 
 To decouple notification dispatch from the legacy PHP monolith without disrupting active users, I implemented an asynchronous Go consumer and executed a phased, user-gated cutover monitored through Datadog:
 
-```mermaid
+{{< mermaid align="center" >}}
 flowchart LR
     A[PHP Monolith] -->|Publishes Domain Event| B[(Apache Kafka)]
     B -->|Consumes Event| C[Go Notification Service]
     C -->|Fetches Content & Permissions| D[Internal gRPC / HTTP & Auth Clients]
     C -->|Renders Payload & Dispatches| E[Notification Delivery]
     C -->|Emits Consumption & Delivery Metrics| F[Datadog Monitoring]
-```
+{{< /mermaid >}}
 
 ---
 
