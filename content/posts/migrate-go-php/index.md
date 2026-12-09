@@ -70,8 +70,16 @@ flowchart LR
 * **Connection to Career Goals:** Being able to navigate multi-repo backend architectures, work with Protobuf/Kafka contracts, and verify production changes with observability tools like Datadog gives me practical experience directly relevant to backend software engineering roles.
 
 <style>
-  .mermaid .cluster rect {
+  .mermaid,
+  .mermaid svg,
+  pre.mermaid,
+  div.mermaid {
+    background: transparent !important;
+    background-color: transparent !important;
+  }
+
+</style>
+  <!-- .mermaid .cluster rect {
     fill: transparent !important;
     stroke: #94a3b8 !important;
-  }
-</style>
+  } -->
