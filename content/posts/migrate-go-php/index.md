@@ -14,7 +14,6 @@ series_weight: 30
 ## Visual Architecture Overview
 
 {{< mermaid align="center" >}}
-<!-- %%{init: {'theme': 'neutral'}}%% -->
 flowchart LR
     subgraph Before ["Legacy Flow (Removed)"]
         direction LR
@@ -82,7 +81,3 @@ flowchart LR
     box-shadow: none !important;
   }
 </style>
-  <!-- .mermaid .cluster rect {
-    fill: transparent !important;
-    stroke: #94a3b8 !important;
-  } -->

@@ -1,39 +1,21 @@
 ---
-title: "Ensuring Event Consistency with the Transactional Outbox Pattern in Go"
+title: "Ensure Event Consistency with Transactional Outbox Pattern in Go"
 date: 2026-12-09
-description: "Work Sample & Reflection: Separating coupled domain events and propagating a shared MySQL transaction (tx) across service layers."
+description: "Separate coupled domain events and use a shared MySQL transaction (tx) across service layers."
 aliases:
   - /posts/lazyload/
   - /posts/engineering/migrate-go-php/
 categories: ["Backend"]
-tags: ["Go", "MySQL", "Kafka", "Distributed Systems"]
+tags: ["Go", "MySQL", "Kafka", "Database Transaction"]
 series: ["Wattpad Software Engineering Intern"]
 series_weight: 30
-
----
-
-## Architecture Overview
-
-Previously, two unrelated domain events were coupled together, and the outbox insert created its own separate transaction instead of sharing the outer business transaction. Separating the flows allowed the MySQL-backed event to commit atomically inside a single transaction (`tx`) before the binlog relay published it to Kafka:
-
-{{< mermaid align="center" >}}
-flowchart LR
-    subgraph Service ["Go Social Service (Single MySQL Transaction: tx)"]
-        direction TB
-        A[Outer Business Layer] -->|1. Write Business State| DB[(MySQL Business Table)]
-        A -->|2. Pass tx Down Layers| B[Inner Event Publisher]
-        B -->|3. Write Outbox Record| OB[(MySQL Outbox Table)]
-    end
-    DB & OB -->|Atomic Commit / Rollback| BL[MySQL Binlog / Outbox Relay]
-    BL -->|Publishes Event| K[(Kafka Topic)]
-{{< /mermaid >}}
 
 ---
 
 ## Situation & Task
 
 * **Context & Goal:** In our Go social service, two different domain events—comment updates & user sentiment updates—were previously mixed together in the same emission path. 
-* **My Role:** Working on the social backend, my task was to decouple the two events and refactor the sentiment-update path so that both the business write and the outbox event insert are done inside one shared MySQL transaction.
+* **My Role:** Working on the social backend, my task was to decouple the two events and refactor the sentiment-update to use the transactional outbox-relay pattern.
 * **Why It Mattered:** Without sharing a transaction, the service could commit the business change to MySQL and then fail while writing the outbox record (or vice versa), leaving downstream Kafka consumers out of sync with the database.
 
 ---
