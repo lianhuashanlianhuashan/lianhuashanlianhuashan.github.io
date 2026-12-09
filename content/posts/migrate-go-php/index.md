@@ -13,8 +13,6 @@ series_weight: 30
 
 ## Visual Architecture Overview
 
-To decouple notification dispatch from the legacy PHP monolith without disrupting active users, I implemented an asynchronous Go consumer and executed a phased, user-gated cutover monitored through Datadog:
-
 {{< mermaid align="center" >}}
 flowchart LR
     subgraph Before ["Legacy Flow (Removed)"]
@@ -34,9 +32,10 @@ flowchart LR
 
 ## Situation & Task (Context and Role)
 
-* **Context & Goal:** As part of a broader backend modernization effort during my Software Engineering Internship at Wattpad, core product workflows were transitioning from a legacy PHP monolith to dedicated Go services. While another team had previously introduced domain event publishing for user list/collection updates, the actual notification dispatch still ran synchronously inside background jobs in the PHP codebase.
-* **Timeline & Role:** Working independently on a sprint ticket with code reviews from senior engineers, my task was to migrate this notification flow into our Go notification service, verify parity with legacy business rules, and decommission the old PHP execution path with zero user-facing disruption.
-* **Key Constraints:** The migration needed to preserve exact template substitution formatting, enforce existing authorization and self-notification rules, and roll out safely in production without sending duplicate alerts to millions of users.
+* **Context & Goal:** During my Software Engineering Internship at Wattpad, we were moving notification logic out of a legacy PHP monolith into our Go notification service. Previously, whenever a user added a story to a reading list, the PHP background job both published a domain event to Kafka and made a synchronous **gRPC** call to the Go notification service to send the feed.
+* **My Role:** Working from a Jira ticket with code reviews from teammates, my task was to make the Go service consume the Kafka domain event directly, match the legacy notification formatting and business rules, and remove the old PHP gRPC call without disrupting users.
+* **Constraints:** The migration had to produce the exact same feed payload format as the PHP version and roll out safely in production.
+
 
 ---
 
@@ -44,7 +43,7 @@ flowchart LR
 
 1. **Tracing the Legacy PHP Workflow & Business Rules:**
    * I traced the full flow across multiple repositories and languages—from reading list creation in PHP, to how the background job published the domain event and called the notification service over **gRPC**, to how the feed body was rendered using our template substitution format.
-   * While auditing the legacy code, I found an authorization check and an older rate-limiting check. After confirming with my team that the rate limit was no longer needed, I dropped it instead of carrying over dead logic.
+   * While tracing the legacy code, I found an authorization check and an older rate-limiting check. After confirming with my team that the rate limit was no longer needed, I dropped it instead of carrying over dead logic.
 2. **Schema Mapping & Go Kafka Consumer Implementation:**
    * I inspected the domain event's **Protobuf** definitions (`.proto` and generated `.pb.go` files) to extract the list owner, the stories in the list, and each story's author.
    * Following the existing pattern in the Go repository, I implemented a new Kafka topic handler and registered it in `main.go` using **`uber/fx`** annotations.
