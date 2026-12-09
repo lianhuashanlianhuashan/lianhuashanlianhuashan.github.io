@@ -1,7 +1,7 @@
 ---
-title: "Migrate backend notification send to Go microservice from legacy PHP code"
+title: "Migrate notification delivery to Go from legacy PHP code"
 date: 2026-11-15T15:00:00+06:00
-description: "Implemented domain events handler for Kafka events in Go, "
+description: "Implemented domain events handler for Kafka events in Go, cleanup PHP grpc calls, used Datadog metrics to monitor deployment."
 aliases:
   - /posts/lazyload/
   - /posts/engineering/migrate-go-php/
@@ -17,11 +17,17 @@ To decouple notification dispatch from the legacy PHP monolith without disruptin
 
 {{< mermaid align="center" >}}
 flowchart LR
-    A[PHP Monolith] -->|Publishes Domain Event| B[(Apache Kafka)]
-    B -->|Consumes Event| C[Go Notification Service]
-    C -->|Fetches Content & Permissions| D[Internal gRPC / HTTP & Auth Clients]
-    C -->|Renders Payload & Dispatches| E[Notification Delivery]
-    C -->|Emits Consumption & Delivery Metrics| F[Datadog Monitoring]
+    subgraph Before ["Legacy Flow (Removed)"]
+        direction LR
+        P1[PHP Monolith] -->|Synchronous gRPC Call| N1[Go Notification Service]
+    end
+    subgraph After ["New Event-Driven Flow"]
+        direction LR
+        P2[PHP Monolith] -->|Publishes Domain Event| K[(Kafka Topic)]
+        K -->|Consumes Event| N2[Go Notification Service]
+        N2 -->|Auth & Template Rendering| D[User Feed]
+        N2 -->|Emits Metrics| M[Datadog]
+    end
 {{< /mermaid >}}
 
 ---
@@ -60,5 +66,5 @@ flowchart LR
 
 * **What I Learned:** This ticket taught me how to trace an entire feature end-to-end across separate repositories, languages, and services (PHP, Protobuf schemas, Kafka, and Go) before writing code, so I could capture every small business rule accurately. I also learned how to safely retire legacy production code through incremental PRs and continuous **Datadog** metric checks after each deploy.
 * **What I Would Do Differently Next Time:**
-  * Instead of relying only on a single test-user gate before opening traffic to 100% of users, I would look into using a **canary rollout** to gradually shift production traffic and catch edge cases at small percentages first.
+  Instead of relying only on a single test-user gate before opening traffic to 100% of users, I would look into using a **canary rollout** to gradually shift production traffic and catch edge cases at small percentages first.
 * **Connection to Career Goals:** Being able to navigate multi-repo backend architectures, work with Protobuf/Kafka contracts, and verify production changes with observability tools like Datadog gives me practical experience directly relevant to backend software engineering roles.
