@@ -9,7 +9,7 @@ hero: images/writeathon_email1.PNG
 heroAlt: "writeathon email screenshot"
 categories: ["Backend"]
 tags: ["Go", "gRPC", "AWS S3", "Kubernetes", "HTML"]
-series: ["Wattpad Software Engineering Intern"]
+series: ["Wattpad Software Engineering Internship"]
 series_weight: 30
 ---
 

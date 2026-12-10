@@ -4,7 +4,7 @@ date: 2026-09-30
 description: "Debugging an HTTP 200 status-code regression, implemented helper for S3 upload error checks, and replacing a hardcoded file-size limit with ini_get() in PHP."
 categories:
   - "Backend"
-series: ["Wattpad Software Engineering Intern"]
+series: ["Wattpad Software Engineering Internship"]
 tags: ["PHP", "AWS S3", "debug"]
 ---
 
