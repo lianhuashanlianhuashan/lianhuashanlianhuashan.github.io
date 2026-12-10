@@ -1,12 +1,12 @@
 ---
-title: "Implement Transactional Outbox Pattern in Go"
+title: "Implement Transactional Outbox Pattern for Sentiment-update in Go"
 date: 2026-12-09
 description: "Separate coupled domain events and use a shared MySQL transaction (tx) across service layers."
 aliases:
   - /posts/lazyload/
   - /posts/engineering/migrate-go-php/
 categories: ["Backend"]
-tags: ["Go", "MySQL", "Kafka", "Database Transaction"]
+tags: ["Go", "MySQL", "Kafka", "Database Transaction", "Datadog"]
 series: ["Wattpad Software Engineering Intern"]
 series_weight: 30
 
@@ -61,7 +61,7 @@ func produceOutboxEvent(ctx context.Context, tx *sql.Tx, event SentimentEvent) e
 ```
 3. **Verification:**
    * Updated unit tests and mocks.
-   * After merging and deploying, I tested sentiment updates using my test account and verified that downstream notifications triggered normally.
+   * After merging and deploying, I monitored Datadog metrics, tested sentiment updates using my test account and verified that downstream notifications triggered normally.
 * **Outcome:** The two domain events are cleanly decoupled in production, and sentiment-change business writes and outbox event emissions now succeed or fail atomically within a single MySQL transaction.
 
 ---
