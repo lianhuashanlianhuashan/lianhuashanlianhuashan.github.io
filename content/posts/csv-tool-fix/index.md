@@ -1,6 +1,6 @@
 ---
 title: "Fix broken CSV Upload Tool"
-date: 2026-9-30
+date: 2026-09-30
 description: "Debugging an HTTP 200 status-code regression, implemented helper for S3 upload error checks, and replacing a hardcoded file-size limit with ini_get() in PHP."
 categories:
   - "Backend"
