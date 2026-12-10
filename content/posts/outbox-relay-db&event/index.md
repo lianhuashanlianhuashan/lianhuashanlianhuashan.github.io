@@ -1,5 +1,5 @@
 ---
-title: "Ensure Event Consistency with Transactional Outbox Pattern in Go"
+title: "Implement Transactional Outbox Pattern in Go"
 date: 2026-12-09
 description: "Separate coupled domain events and use a shared MySQL transaction (tx) across service layers."
 aliases:
