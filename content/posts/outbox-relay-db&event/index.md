@@ -1,6 +1,6 @@
 ---
 title: "Implement Transactional Outbox Pattern for Sentiment-update in Go"
-date: 2026-12-09
+date: 2026-11-22
 description: "Separate coupled domain events and use a shared MySQL transaction (tx) across service layers."
 aliases:
   - /posts/lazyload/

@@ -1,6 +1,6 @@
 ---
 title: "Migrate notification delivery to Go from legacy PHP code"
-date: 2026-11-15T15:00:00+06:00
+date: 2026-12-10T15:00:00+06:00
 description: "Implemented domain events handler for Kafka events in Go, cleanup PHP grpc calls, used Datadog metrics to monitor deployment."
 aliases:
   - /posts/lazyload/

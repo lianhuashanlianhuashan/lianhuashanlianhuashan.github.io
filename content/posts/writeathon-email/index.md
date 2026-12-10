@@ -1,6 +1,6 @@
 ---
-title: "Building & Scheduling an Event Email Campaign via gRPC and AWS S3"
-date: 2026-12-09
+title: "Building & Scheduling Writeathon Email Campaign via gRPC and AWS S3"
+date: 2026-11-06
 description: "Work Sample & Reflection: Partnering with Product Managers to build a responsive HTML email template and schedule a targeted campaign via gRPC and Kubernetes."
 aliases:
   - /posts/lazyload/
