@@ -33,7 +33,11 @@ jobs:
           extended: true
 
       - name: Install Dart Sass
-        run: sudo npm install -g sass-embedded@1.77.8
+        run: |
+          curl -LJO https://github.com/sass/dart-sass/releases/download/1.77.8/dart-sass-1.77.8-linux-x64.tar.gz
+          tar -xf dart-sass-1.77.8-linux-x64.tar.gz
+          sudo cp -r dart-sass/* /usr/local/bin/
+          rm -rf dart-sass dart-sass-1.77.8-linux-x64.tar.gz
 
       - name: Install Node dependencies
         run: |
