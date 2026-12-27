@@ -26,10 +26,14 @@ jobs:
         with:
           node-version: "22"
 
-      - name: Install Hugo Extended & Dart Sass
-        run: |
-          sudo snap install hugo
-          sudo npm install -g sass
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: '0.145.0'
+          extended: true
+
+      - name: Install Dart Sass
+        run: sudo npm install -g sass@1.77.8
 
       - name: Install Node dependencies
         run: |
